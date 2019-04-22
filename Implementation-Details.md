@@ -1,0 +1,1 @@
+The project is implemented using MVC framework - Django in this case. Build is done using continuous integration tool - pybuild and is deployed to AWS after all the builds are checked properly.
