@@ -16,3 +16,6 @@ Generation of Attendance Report of individual students using the attendance shee
 
 The project is implemented using MVC framework - Django in this case. Build is done using a continuous integration tool - pybuild and is deployed to AWS after all the builds are checked properly.
 
+**Test Documentation**
+
+The unit test cases were written in python and were checked properly and in case of failures were handled efficiently. The coverage report is 70% till now.
