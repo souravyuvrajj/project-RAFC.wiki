@@ -13,3 +13,6 @@ Made attendance procedure online.
 Generation of Attendance Report of individual students using the attendance sheet given by the teacher. 
 
 **Implementation Details**
+
+The project is implemented using MVC framework - Django in this case. Build is done using a continuous integration tool - pybuild and is deployed to AWS after all the builds are checked properly.
+
