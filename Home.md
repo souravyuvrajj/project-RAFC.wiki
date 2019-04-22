@@ -19,3 +19,13 @@ The project is implemented using MVC framework - Django in this case. Build is d
 **Test Documentation**
 
 The unit test cases were written in python and were checked properly and in case of failures were handled efficiently. The coverage report is 70% till now.
+
+**Tools used**
+
+MVC Framework - Django
+
+Languages - Python, HTML, CSS, Bootstrap
+
+Penetration testing - OWASP ZAP
+
+Build - pybuild
