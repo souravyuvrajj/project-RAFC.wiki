@@ -1,0 +1,1 @@
+The unit test cases were written in python and were checked properly and in case of failures were handled efficiently. Coverage report is 70% till now. 
