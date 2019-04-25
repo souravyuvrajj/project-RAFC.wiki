@@ -31,6 +31,7 @@ Penetration testing - Arachni(security scanner and penetration testing tool)
 Build - pybuild
 
 **Code Coverage**
+
 pip install coverage
 
 coverage run --source='.' manage.py test feedback(basically app or project name to be tested)
